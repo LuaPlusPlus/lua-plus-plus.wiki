@@ -68,9 +68,3 @@ we append class: making lua pass an instance of the class with each function cal
 Now line #12 an example of a static class function: static function coolCat()
 What this means is: class.coolCat() will now work exactly like a static class in
 another language like java or c#.
-
-#### [WIP] The idea of "safe"
-
-Safe, what is safe in L++? Safe is a way to make sure you're calling/editing/reading a
-variable that you're actually sure exists. How do we use "safe" in L++? Well, simply we can
-use `my&.cool&.variable = 40` What this is the equivalent of doing is: `if my and my.cool then return end.`
