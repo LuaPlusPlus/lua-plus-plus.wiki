@@ -24,8 +24,8 @@ local thomas = new cat("Thomas")
 thomas:set_age(50)
 thomas:set_name("Thomas v2")
 print(thomas:isCat()) - outputs -> true
-print(thomas:get_name()) - outputs -> "Thomas v2"
-print(thomas:get_age()) - outputs -> 50
+print(thomas:getName()) - outputs -> "Thomas v2"
+print(thomas:getAge()) - outputs -> 50
 ```
  
 Alright, well that's a cool demo, what does it mean?
