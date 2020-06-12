@@ -7,6 +7,6 @@ Goto releases and download the `luapp-jar-with-dependencies.jar` file, of the mo
 Run the java file with `java -jar luapp-jar-with-dependencies.jar "c:\my\cool\file\path.lpp"` this will convert
 a single file.<br>
 
-**IF STARTING THE WATCHER WIP:**<br>
+**IF STARTING THE WATCHER *WIP*:**<br>
 Run the java file with `java -jar luapp-jar-with-dependencies.jar "c:\my\cool\path\" -watch` this will convert
-a file on it's save.
+a file on it being saved.
