@@ -46,6 +46,6 @@ Now line #6 the constructor: The constructor is a crucial part of creating a cla
  
 Now line #9 an example of a class function. A class function: function isCat() These are just regular Lua functions but we append class: making Lua pass an instance of the class with each function call.
  
-#### [WIP] static class functions
+#### [WIP] Static Class Functions
  
 Now line #12 an example of a static class function: `static function coolCat()` What this means is: class.coolCat() will now work exactly like a static class in another language like java or c#.
