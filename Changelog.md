@@ -1,6 +1,9 @@
 # Version 1.0.0
 The initial version of Lua++
 
+### 1.0.4.5
+- Disabled debug
+
 ### 1.0.4
 - Bug fixes
 - Changed how the keyword `new` works
