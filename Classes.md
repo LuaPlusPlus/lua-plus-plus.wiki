@@ -1,5 +1,3 @@
-# Classes
-
 ## Example Class
 ```lua
 class cat
