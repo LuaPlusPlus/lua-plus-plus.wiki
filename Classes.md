@@ -19,8 +19,8 @@ class cat
 end
  
 local thomas = cat.new("Thomas")
-thomas:set_age(50)
-thomas:set_name("Thomas v2")
+thomas:setNge(50)
+thomas:setName("Thomas v2")
 print(thomas:isCat()) -- outputs -> true
 print(thomas:getName()) -- outputs -> "Thomas v2"
 print(thomas:getAge()) -- outputs -> 50
