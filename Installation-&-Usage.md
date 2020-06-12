@@ -5,7 +5,8 @@ Goto releases and download the `luapp-jar-with-dependencies.jar` file, of the mo
 ## Usage
 **IF COMPILING ONE FILE:**
 Run the java file with `java -jar luapp-jar-with-dependencies.jar "c:\my\cool\file\path.lpp"` this will convert<br>
-a single file.
+a single file.<br>
+
 **IF STARTING THE WATCHER WIP:**
 Run the java file with `java -jar luapp-jar-with-dependencies.jar "c:\my\cool\path\" -watch` this will convert<br>
 a single file.
