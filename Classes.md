@@ -18,7 +18,7 @@ class cat
     end
 end
  
-local thomas = new cat("Thomas")
+local thomas = cat.new("Thomas")
 thomas:set_age(50)
 thomas:set_name("Thomas v2")
 print(thomas:isCat()) -- outputs -> true
@@ -38,7 +38,7 @@ So we go down to line #2 name {get set} this line generates getter and/or setter
  
 ####  Constructors
  
-Now line #6 the constructor: The constructor is a crucial part of creating a class, although it's not required it's recommended for most use cases. It allows for you in L++ to use something like `new class-name("hello",1337)` a constructor gets given a set of parameters to be used within the function, much like any other function the new instance of the class is called self in the constructor or any function within the class a constructor will ALWAYS return the instance of the new class.
+Now line #6 the constructor: The constructor is a crucial part of creating a class, although it's not required it's recommended for most use cases. It allows for you in L++ to use something like `class-name.new("hello",1337)` a constructor gets given a set of parameters to be used within the function, much like any other function the new instance of the class is called self in the constructor or any function within the class a constructor will ALWAYS return the instance of the new class.
  
 #### Class functions
  
